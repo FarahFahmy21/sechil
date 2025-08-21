@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>هيدر موقع موضوع</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: Tahoma, Arial, sans-serif; }
+
+    header {
+      background-color: #158885; /* رمادي غامق زي الصورة */
+      padding: 10px 20px;
+      margin-bottom: 20px;
+    }
+
+    .navbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    /* اللوجو */
+    .logo {
+      order: 1;
+      font-size: 22px;
+      font-weight: bold;
+      color: #fff;
+      text-decoration: none;
+      width: 400px;
+      display: flex;
+    }
+
+    /* البحث */
+    .search-box {
+      order: 2;
+      flex-grow: 1;
+      margin: 0 20px;
+      display: flex;
+    }
+
+    .search-box input {
+      width: 100%;
+      padding: 6px 12px;
+      border: none;
+      /* border-radius: 20px 0 0 20px; */
+      outline: none;
+    }
+
+    .search-box button {
+      border: none;
+      padding: 6px 12px;
+      /* border-radius: 0 20px 20px 0; */
+      background: #eee;
+      cursor: pointer;
+    }
+
+    /* زر المنيو */
+    .menu-btn {
+      order: 3;
+      font-size: 22px;
+      color: #fff;       /* أبيض زي الصورة */
+      background: none;
+      border: none;
+      cursor: pointer;
+    }
+    .breadcrumbs{
+        background-color: rgb(171, 166, 166);
+        color: rgb(57, 55, 55);
+        padding: 10px;
+    }
+    .side{
+        margin-right: auto;
+        height: 80%;
+        width: 350px;
+        
+    }
+    .part{
+        width: 250px;
+        height: 200px;
+        display: inline-block;
+        padding: 15px;
+    }
+    .container {
+  display: flex;
+  margin-top: 30px;
+  flex-direction: row-reverse; /* عشان العربي يفضل يمين */
+
+ 
+}
+
+.side {
+  width: 550px;
+  margin-left: 50px; /* مسافة بينه وبين المحتوى */
+}
+
+.content {
+  flex-grow: 1;
+}
+.dd{
+    width: 100px;
+}
+.mh{
+    background-color: rgb(201, 192, 192);
+    border-bottom: solid 2px rgb(10, 98, 101);
+    padding: 5px;
+}
+.bo{
+    border-bottom: solid 2px ;
+    width: 150px;
+    padding-bottom: 5px;
+    color: rgb(74, 74, 208);
+}
+a { color: #12549a; }
+a:hover { color: #661e0a; } /* لون مختلف لما الماوس ييجي */
+
+li{
+    margin-right: 30px;
+    color: rgb(80, 161, 186);
+}
+.part{
+    color: rgb(80, 161, 186)
+}
+  </style>
+</head>
+<body>
+
+  <header>
+    <nav class="navbar">
+      <button class="menu-btn">&#9776;</button>
+      <form class="search-box">
+        <button type="submit">🔍</button>
+        <input type="text" placeholder="ابحث هنا...">
+        
+      </form>
+      <a href="#" class="logo"><h1>الموضوع </h1><sub><small>اكبر موقع عربي بالعالم</small></sub></a>
+    </nav>
+  </header>
+
+  <!-- breadcrumbs -->
+<div class="breadcrumbs">
+  <a href="#">الرئيسية</a>
+  <span>/</span>
+  <a href="#">حول العالم</a>
+  <span>.</span>
+  <a href="#">جزر سياحية</a>
+  <span>/</span>
+  <span>جزر سيشل</span>
+</div>
+<section class="container">
+<aside class="side">
+    <p style="font-size: 20px;">الزوار شاهدوا ايضا</p>
+    <hr>
+    <section class="part">
+        <img src="../images/img1.jpg" alt="" width="250px" height="150px">
+        <p>جزيرة بالي</p>
+    </section>
+    <section class="part">
+        <img src="../images/img2.webp" alt="" width="250px" height="150px">
+        <p>جزيرة هولولولو</p>
+    </section>
+    <section class="part">
+        <img src="../images/img3.webp" alt="" width="250px" height="150px">
+        <p>جزيرة هاواي</p>
+    </section>
+    <section class="part">
+        <img src="../images/img4.webp" alt="" width="250px" height="150px">
+        <p>جزيرة الشراع</p>
+    </section>
+    <section class="part">
+        <img src="../images/img5.webp" alt="" width="250px" height="150px">
+        <p>جزيرة النور</p>
+    </section>
+    <section class="part">
+        <img src="../images/img6.jpg" alt="" width="250px" height="150px">
+        <p>جزر بوكيت</p>
+    </section>
+    <section class="part">
+        <img src="../images/img7.webp" alt="" width="250px" height="150px">
+        <p>جزيرة العام</p>
+    </section>
+    <section class="part">
+        <img src="../images/img8.jpg" alt="" width="250px" height="150px">
+        <p>جزر البهاما</p>
+    </section>
+    <section class="part">
+        <img src="../images/img3.webp" alt="" width="250px" height="150px">
+        <p>جزيرة هاواي</p>
+    </section>
+    <section class="part">
+        <img src="../images/img4.webp" alt="" width="250px" height="150px">
+        <p>جزيرة الشراع</p>
+    </section>
+    <section class="part">
+        <img src="../images/img5.webp" alt="" width="250px" height="150px">
+        <p>جزيرة النور</p>
+    </section>
+    <section class="part">
+        <img src="../images/img6.jpg" alt="" width="250px" height="150px">
+        <p>جزر بوكيت</p>
+    </section>
+    
+</aside>
+
+<main class="content">
+    <h1 style="font-size: 50px;">جزر سيشل</h1><br>
+    <img  style="margin-right: 20px; display: block;" src="../images/img1.jpg" alt="" width="800px" height="300px">
+    <section class="container">
+        <main class="side">
+            <h4 class="mh"> محتويات</h4>
+          <ul type="none">
+                <li>١. جزر سيشل</li>
+                <li>٢. ماهو افضل وقت لزيارةجزر سيشل ؟</li>
+                <li>٣. تكلفة السفر الى جزر سيشل</li>
+                <li>٤. معلومات سياحية هامة حول جزر سيشل </li>
+
+                <li>٥. المراجع</li>
+                </ul>
+         
+            <br><hr>
+
+            <h1>جزر سيشل</h1>
+            <section style="color: #12549a;">تقع جمهورية السيشل في غرب المحيط الهندي</section>
+            <p>وتقع تحديدا بين خطي عرض 4 درجات و11 درجة جنوبا.وخطي طول 46 درجة و56 درجة شرقا </p>
+        </main>
+        <aside class="content" style=" margin-right: 20px;width: 50px;">
+            <p class="bo" style="color: black;">ذات صلة</p><br>
+            <a href="" class="bo">اين تقع جزر القمر</a><br><br>
+            <a href="" class="bo">ماهي عاصمة جزيرة سيشل</a><br><br>
+            <a href="" class="bo">جزيرة سيشل اين تقع</a><br><br>
+            <a href="" class="bo">موقع جزيرة قمر</a><br><br>
+        </aside>
+        
+    </section>
+</main>
+</section>
+</body>
+</html>
